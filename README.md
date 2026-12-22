@@ -1,6 +1,9 @@
 
 # Abubakar Shaikh — Developer Portfolio
 
+**Live Website:** [abubakar-shaikh-portfolio.vercel.app](https://abubakar-shaikh-portfolio.vercel.app/)
+
+
 A personal developer portfolio built to showcase my professional experience, education, technical skills, and projects. The portfolio focuses on a clean, modern dark interface with simple navigation and interactive components.
 
 ## Overview

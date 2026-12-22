@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://yourdomain.com"),
+  metadataBase: new URL("https://abubakar-shaikh-portfolio.vercel.app/"),
 
   title: {
     default: "Abubakar Shaikh | Full Stack Developer",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     title: "Abubakar Shaikh | Full Stack Developer",
     description:
       "Explore my experience, skills, and projects in frontend and full-stack development.",
-    url: "https://yourdomain.com",
+    url: "https://abubakar-shaikh-portfolio.vercel.app/",
     siteName: "Abubakar Shaikh Portfolio",
     type: "website",
   },
