@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 456" width="100%" height="100%" style="font-family: -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif;">
+  <defs>
+    <clipPath id="window-clip">
+      <rect width="670" height="456" rx="14" ry="14" />
+    </clipPath>
+    <filter id="card-shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06" />
+    </filter>
+  </defs>
+
+  <g clip-path="url(#window-clip)">
+    
+    <rect width="670" height="456" fill="#F4F6F4" />
+
+    
+    <rect width="670" height="34" fill="#2B3035" />
+    <circle cx="22" cy="17" r="5" fill="#FF5F56" />
+    <circle cx="40" cy="17" r="5" fill="#FFBD2E" />
+    <circle cx="58" cy="17" r="5" fill="#27C93F" />
+
+    
+    <text x="28" y="64" font-size="11" font-weight="700" fill="#4B5E54" letter-spacing="1.2">PLAN AHEAD</text>
+    <text x="28" y="92" font-size="24" font-weight="800" fill="#0E2018">EMI Calculator</text>
+    <text x="28" y="112" font-size="12" fill="#5B6B63">See what your loan could cost, month by month.</text>
+
+    
+    <rect x="28" y="128" width="386" height="190" rx="12" fill="#FFFFFF" stroke="#DCE3DE" stroke-width="1" filter="url(#card-shadow)" />
+    <text x="46" y="156" font-size="14" font-weight="700" fill="#0E2018">Your loan details</text>
+
+    
+    <rect x="304" y="140" width="92" height="22" rx="11" fill="#EAF2ED" />
+    <circle cx="316" cy="151" r="3" fill="#2E7D5B" />
+    <text x="325" y="154.5" font-size="9" font-weight="700" fill="#1F563E" letter-spacing="0.4">LIVE ESTIMATE</text>
+
+    
+    <text x="46" y="186" font-size="12" font-weight="600" fill="#1F2E27">Principal amount</text>
+    <rect x="306" y="170" width="90" height="24" rx="5" fill="#F4F6F4" stroke="#DCE3DE" stroke-width="1" />
+    <text x="315" y="186" font-size="11" fill="#4B5E54">₹</text>
+    <text x="387" y="186" font-size="11" font-weight="600" fill="#0E2018" text-anchor="end">500000</text>
+    <line x1="46" y1="204" x2="396" y2="204" stroke="#DCE3DE" stroke-width="3" stroke-linecap="round" />
+    <line x1="46" y1="204" x2="62" y2="204" stroke="#0F3527" stroke-width="3" stroke-linecap="round" />
+    <circle cx="62" cy="204" r="5" fill="#0F3527" />
+
+    
+    <text x="46" y="236" font-size="12" font-weight="600" fill="#1F2E27">Interest rate (annual)</text>
+    <rect x="306" y="220" width="90" height="24" rx="5" fill="#F4F6F4" stroke="#DCE3DE" stroke-width="1" />
+    <text x="387" y="236" font-size="11" font-weight="600" fill="#0E2018" text-anchor="end">8.5 %</text>
+    <line x1="46" y1="254" x2="396" y2="254" stroke="#DCE3DE" stroke-width="3" stroke-linecap="round" />
+    <line x1="46" y1="254" x2="108" y2="254" stroke="#0F3527" stroke-width="3" stroke-linecap="round" />
+    <circle cx="108" cy="254" r="5" fill="#0F3527" />
+
+    
+    <text x="46" y="286" font-size="12" font-weight="600" fill="#1F2E27">Loan duration (months)</text>
+    <rect x="306" y="270" width="90" height="24" rx="5" fill="#F4F6F4" stroke="#DCE3DE" stroke-width="1" />
+    <text x="387" y="286" font-size="11" font-weight="600" fill="#0E2018" text-anchor="end">60 mo</text>
+    <line x1="46" y1="304" x2="396" y2="304" stroke="#DCE3DE" stroke-width="3" stroke-linecap="round" />
+    <line x1="46" y1="304" x2="104" y2="304" stroke="#0F3527" stroke-width="3" stroke-linecap="round" />
+    <circle cx="104" cy="304" r="5" fill="#0F3527" />
+
+    
+    <rect x="430" y="128" width="212" height="190" rx="12" fill="#0F3527" filter="url(#card-shadow)" />
+    <text x="448" y="156" font-size="10" font-weight="700" fill="#A3C2B4" letter-spacing="0.8">YOUR MONTHLY EMI</text>
+    <rect x="592" y="142" width="32" height="18" rx="4" fill="none" stroke="#4F7A68" stroke-width="1" />
+    <text x="608" y="154" font-size="9" font-weight="700" fill="#D4E6DD" text-anchor="middle">INR</text>
+
+    <text x="448" y="196" font-size="27" font-weight="800" fill="#FFFFFF">₹10,258.27</text>
+    <text x="448" y="213" font-size="10.5" fill="#A3C2B4">Estimated monthly payment</text>
+
+    
+    <text x="448" y="239" font-size="11" fill="#C4DBD0">Principal amount</text>
+    <text x="624" y="239" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="end">₹5,00,000.00</text>
+
+    <text x="448" y="257" font-size="11" fill="#C4DBD0">Total interest</text>
+    <text x="624" y="257" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="end">₹1,15,495.89</text>
+
+    <line x1="448" y1="268" x2="624" y2="268" stroke="#285947" stroke-width="1" />
+
+    <text x="448" y="286" font-size="11" fill="#C4DBD0">Total payment</text>
+    <text x="624" y="286" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="end">₹6,15,495.89</text>
+
+    
+    <rect x="448" y="300" width="176" height="5" rx="2.5" fill="#325E4E" />
+    <rect x="448" y="300" width="142" height="5" rx="2.5" fill="#A7D49B" />
+
+    
+    <rect x="28" y="334" width="614" height="104" rx="12" fill="#FFFFFF" stroke="#DCE3DE" stroke-width="1" filter="url(#card-shadow)" />
+    <text x="46" y="358" font-size="13" font-weight="700" fill="#0E2018">Repayment schedule</text>
+    <rect x="530" y="344" width="94" height="20" rx="10" fill="#EAF2ED" />
+    <text x="577" y="357" font-size="9" font-weight="600" fill="#1F563E" text-anchor="middle">60 monthly payments</text>
+
+    
+    <rect x="42" y="370" width="586" height="22" rx="4" fill="#EFF3F0" />
+    <text x="56" y="384.5" font-size="10" font-weight="700" fill="#3E5047">Month</text>
+    <text x="200" y="384.5" font-size="10" font-weight="700" fill="#3E5047">Payment</text>
+    <text x="332" y="384.5" font-size="10" font-weight="700" fill="#3E5047">Principal</text>
+    <text x="464" y="384.5" font-size="10" font-weight="700" fill="#3E5047">Interest</text>
+    <text x="614" y="384.5" font-size="10" font-weight="700" fill="#3E5047" text-anchor="end">Remaining balance</text>
+
+    
+    <text x="56" y="408" font-size="10.5" fill="#4B5E54">01</text>
+    <text x="200" y="408" font-size="10.5" fill="#1F2E27">₹10,258.27</text>
+    <text x="332" y="408" font-size="10.5" fill="#1F2E27">₹6,716.60</text>
+    <text x="464" y="408" font-size="10.5" fill="#1F2E27">₹3,541.67</text>
+    <text x="614" y="408" font-size="10.5" font-weight="700" fill="#0E2018" text-anchor="end">₹4,93,283.40</text>
+    <line x1="42" y1="416" x2="628" y2="416" stroke="#EFF3F0" stroke-width="1" />
+
+    
+    <text x="56" y="431" font-size="10.5" fill="#4B5E54">02</text>
+    <text x="200" y="431" font-size="10.5" fill="#1F2E27">₹10,258.27</text>
+    <text x="332" y="431" font-size="10.5" fill="#1F2E27">₹6,764.18</text>
+    <text x="464" y="431" font-size="10.5" fill="#1F2E27">₹3,494.09</text>
+    <text x="614" y="431" font-size="10.5" font-weight="700" fill="#0E2018" text-anchor="end">₹4,86,519.22</text>
+  </g>
+</svg>

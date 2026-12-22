@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 456" width="100%" height="100%" style="font-family: -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif;">
+  <defs>
+    <clipPath id="cnapp-window-clip">
+      <rect width="670" height="456" rx="14" ry="14" />
+    </clipPath>
+    <filter id="cnapp-card-shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.05" />
+    </filter>
+  </defs>
+
+  <g clip-path="url(#cnapp-window-clip)">
+    
+    <rect width="670" height="456" fill="#F8FAFC" />
+
+    
+    <rect width="670" height="34" fill="#2B3035" />
+    <circle cx="22" cy="17" r="5" fill="#FF5F56" />
+    <circle cx="40" cy="17" r="5" fill="#FFBD2E" />
+    <circle cx="58" cy="17" r="5" fill="#27C93F" />
+
+    
+    <rect x="0" y="34" width="670" height="28" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <text x="18" y="52" font-size="9.5" fill="#64748B">Home &gt; <tspan fill="#2563EB" font-weight="600">Dashboard V2</tspan></text>
+    <rect x="520" y="40" width="132" height="16" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+    <circle cx="529" cy="48" r="2.8" fill="none" stroke="#94A3B8" stroke-width="1.1" />
+    <line x1="531.2" y1="50.2" x2="533.5" y2="52.5" stroke="#94A3B8" stroke-width="1.1" />
+    <text x="539" y="51" font-size="8" fill="#94A3B8">Search anything...</text>
+
+    
+    <text x="18" y="84" font-size="14" font-weight="700" fill="#0F172A">CNAPP Dashboard</text>
+    <rect x="532" y="71" width="54" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+    <text x="559" y="83" font-size="8" font-weight="600" fill="#334155" text-anchor="middle">+ Add Widget</text>
+    <rect x="590" y="71" width="18" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+    <text x="599" y="83" font-size="9" fill="#475569" text-anchor="middle">↻</text>
+    <rect x="612" y="71" width="14" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+    <text x="619" y="83" font-size="9" fill="#475569" text-anchor="middle">⋮</text>
+    <rect x="630" y="71" width="24" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+    <text x="642" y="83" font-size="8" font-weight="600" fill="#334155" text-anchor="middle">2d ▾</text>
+
+    
+    <text x="18" y="106" font-size="9.5" font-weight="700" fill="#0F172A">CSPM Executive Dashboard</text>
+
+    
+    <rect x="18" y="113" width="204" height="92" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cnapp-card-shadow)" />
+    <text x="28" y="127" font-size="8.5" font-weight="700" fill="#0F172A">Cloud Accounts</text>
+    <text x="211" y="127" font-size="8.5" fill="#991B1B">✕</text>
+    <circle cx="72" cy="164" r="24" fill="none" stroke="#E0E7FF" stroke-width="8" />
+    <path d="M 72 140 A 24 24 0 1 1 65 187.5" fill="none" stroke="#4F46E5" stroke-width="8" />
+    <text x="72" y="163" font-size="11" font-weight="700" fill="#0F172A" text-anchor="middle">2</text>
+    <text x="72" y="173" font-size="7" fill="#64748B" text-anchor="middle">Total</text>
+    <circle cx="122" cy="156" r="2.8" fill="#4F46E5" />
+    <text x="129" y="159" font-size="7.5" fill="#334155">Connected <tspan fill="#94A3B8">(2)</tspan></text>
+    <circle cx="122" cy="169" r="2.8" fill="#C7D2FE" />
+    <text x="129" y="172" font-size="7.5" fill="#334155">Not Connected <tspan fill="#94A3B8">(2)</tspan></text>
+
+    
+    <rect x="232" y="113" width="204" height="92" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cnapp-card-shadow)" />
+    <text x="242" y="127" font-size="8.5" font-weight="700" fill="#0F172A">Cloud Account Risk Assessment</text>
+    <text x="425" y="127" font-size="8.5" fill="#991B1B">✕</text>
+    <circle cx="286" cy="164" r="24" fill="none" stroke="#16A34A" stroke-width="8" />
+    <path d="M 286 140 A 24 24 0 0 0 262.5 169" fill="none" stroke="#DC2626" stroke-width="8" />
+    <path d="M 262.5 169 A 24 24 0 0 0 266 177" fill="none" stroke="#EAB308" stroke-width="8" />
+    <text x="286" y="163" font-size="10.5" font-weight="700" fill="#0F172A" text-anchor="middle">9659</text>
+    <text x="286" y="173" font-size="7" fill="#64748B" text-anchor="middle">Total</text>
+    <circle cx="336" cy="148" r="2.6" fill="#DC2626" />
+    <text x="343" y="151" font-size="7.2" fill="#334155">Failed <tspan fill="#94A3B8">(1689)</tspan></text>
+    <circle cx="336" cy="159" r="2.6" fill="#EAB308" />
+    <text x="343" y="162" font-size="7.2" fill="#334155">Warning <tspan fill="#94A3B8">(681)</tspan></text>
+    <circle cx="336" cy="170" r="2.6" fill="#94A3B8" />
+    <text x="343" y="173" font-size="7.2" fill="#334155">Not available <tspan fill="#94A3B8">(36)</tspan></text>
+    <circle cx="336" cy="181" r="2.6" fill="#16A34A" />
+    <text x="343" y="184" font-size="7.2" fill="#334155">Passed <tspan fill="#94A3B8">(7253)</tspan></text>
+
+    
+    <rect x="446" y="113" width="206" height="92" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="524" y="150" width="50" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+    <text x="549" y="162" font-size="7.5" font-weight="600" fill="#475569" text-anchor="middle">+ Add Widget</text>
+
+    
+    <text x="18" y="224" font-size="9.5" font-weight="700" fill="#0F172A">CWPP Dashboard</text>
+
+    <rect x="18" y="231" width="204" height="92" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cnapp-card-shadow)" />
+    <text x="28" y="245" font-size="8.2" font-weight="700" fill="#0F172A">Top 5 Namespace Specific Alerts</text>
+    <text x="211" y="245" font-size="8.5" fill="#991B1B">✕</text>
+    <rect x="112" y="264" width="16" height="14" rx="2" fill="none" stroke="#CBD5E1" stroke-width="1.2" />
+    <line x1="115" y1="275" x2="115" y2="270" stroke="#94A3B8" stroke-width="1.2" />
+    <line x1="120" y1="275" x2="120" y2="267" stroke="#94A3B8" stroke-width="1.2" />
+    <line x1="125" y1="275" x2="125" y2="272" stroke="#94A3B8" stroke-width="1.2" />
+    <text x="120" y="291" font-size="7.5" fill="#64748B" text-anchor="middle">No Graph data available!</text>
+
+    <rect x="232" y="231" width="204" height="92" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cnapp-card-shadow)" />
+    <text x="242" y="245" font-size="8.2" font-weight="700" fill="#0F172A">Workload Alerts</text>
+    <text x="425" y="245" font-size="8.5" fill="#991B1B">✕</text>
+    <rect x="326" y="264" width="16" height="14" rx="2" fill="none" stroke="#CBD5E1" stroke-width="1.2" />
+    <line x1="329" y1="275" x2="329" y2="270" stroke="#94A3B8" stroke-width="1.2" />
+    <line x1="334" y1="275" x2="334" y2="267" stroke="#94A3B8" stroke-width="1.2" />
+    <line x1="339" y1="275" x2="339" y2="272" stroke="#94A3B8" stroke-width="1.2" />
+    <text x="334" y="291" font-size="7.5" fill="#64748B" text-anchor="middle">No Graph data available!</text>
+
+    <rect x="446" y="231" width="206" height="92" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="524" y="268" width="50" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+    <text x="549" y="280" font-size="7.5" font-weight="600" fill="#475569" text-anchor="middle">+ Add Widget</text>
+
+    
+    <text x="18" y="342" font-size="9.5" font-weight="700" fill="#0F172A">Registry Scan</text>
+
+    <rect x="18" y="349" width="204" height="92" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cnapp-card-shadow)" />
+    <text x="28" y="363" font-size="8.2" font-weight="700" fill="#0F172A">Image Risk Assessment</text>
+    <text x="211" y="363" font-size="8.5" fill="#991B1B">✕</text>
+    <text x="28" y="378" font-size="9.5" font-weight="700" fill="#0F172A">1470 <tspan font-size="7.5" font-weight="400" fill="#64748B">Total Vulnerabilities</tspan></text>
+    <rect x="28" y="386" width="184" height="6" rx="3" fill="#E2E8F0" />
+    <rect x="28" y="386" width="18" height="6" rx="3" fill="#991B1B" />
+    <rect x="46" y="386" width="46" height="6" fill="#DC2626" />
+    <rect x="92" y="386" width="52" height="6" fill="#EA580C" />
+    <rect x="144" y="386" width="60" height="6" fill="#EAB308" />
+    <circle cx="32" cy="404" r="2.2" fill="#991B1B" /><text x="38" y="407" font-size="7" fill="#334155">Critical (9)</text>
+    <circle cx="118" cy="404" r="2.2" fill="#DC2626" /><text x="124" y="407" font-size="7" fill="#334155">High (150)</text>
+    <circle cx="32" cy="416" r="2.2" fill="#EA580C" /><text x="38" y="419" font-size="7" fill="#334155">Medium (770)</text>
+    <circle cx="118" cy="416" r="2.2" fill="#EAB308" /><text x="124" y="419" font-size="7" fill="#334155">Low (540)</text>
+    <circle cx="32" cy="428" r="2.2" fill="#94A3B8" /><text x="38" y="431" font-size="7" fill="#334155">Unknown (1)</text>
+
+    <rect x="232" y="349" width="204" height="92" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cnapp-card-shadow)" />
+    <text x="242" y="363" font-size="8.2" font-weight="700" fill="#0F172A">Image Security Issues</text>
+    <text x="425" y="363" font-size="8.5" fill="#991B1B">✕</text>
+    <text x="242" y="378" font-size="9.5" font-weight="700" fill="#0F172A">2 <tspan font-size="7.5" font-weight="400" fill="#64748B">Total Images</tspan></text>
+    <rect x="242" y="386" width="184" height="6" rx="3" fill="#CBD5E1" />
+    <rect x="242" y="386" width="38" height="6" rx="3" fill="#991B1B" />
+    <rect x="280" y="386" width="76" height="6" fill="#DC2626" />
+    <rect x="356" y="386" width="28" height="6" fill="#EA580C" />
+    <rect x="384" y="386" width="20" height="6" fill="#EAB308" />
+    <circle cx="246" cy="404" r="2.2" fill="#991B1B" /><text x="252" y="407" font-size="7" fill="#334155">Critical (2)</text>
+    <circle cx="332" cy="404" r="2.2" fill="#DC2626" /><text x="338" y="407" font-size="7" fill="#334155">High (2)</text>
+    <circle cx="246" cy="416" r="2.2" fill="#EA580C" /><text x="252" y="419" font-size="7" fill="#334155">Medium (2)</text>
+    <circle cx="332" cy="416" r="2.2" fill="#EAB308" /><text x="338" y="419" font-size="7" fill="#334155">Low (1)</text>
+    <circle cx="246" cy="428" r="2.2" fill="#94A3B8" /><text x="252" y="431" font-size="7" fill="#334155">Unknown (1)</text>
+
+    <rect x="446" y="349" width="206" height="92" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <rect x="524" y="386" width="50" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+    <text x="549" y="398" font-size="7.5" font-weight="600" fill="#475569" text-anchor="middle">+ Add Widget</text>
+  </g>
+</svg>
