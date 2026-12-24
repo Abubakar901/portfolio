@@ -6,7 +6,7 @@ import SocialLinks from "@/components/SocialLinks/SocialLinks";
 const Introduction = () => {
   return (
     <section className="" id="home">
-      <div className="flex items-center gap-4">
+      <div className="flex items-center gap-2 sm:gap-4">
         <Avatar />
         <div className="flex flex-col gap-1.5">
           <h1 className="text-2xl font-bold text-white">Abubakar Shaikh</h1>
