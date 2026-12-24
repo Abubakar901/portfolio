@@ -1,3 +1,5 @@
+import { MapPin } from "lucide-react";
+
 import Avatar from "@/components/Introduction/Avatar/Avatar";
 import SocialLinks from "@/components/SocialLinks/SocialLinks";
 
@@ -6,16 +8,17 @@ const Introduction = () => {
     <section className="" id="home">
       <div className="flex items-center gap-4">
         <Avatar />
-        <div>
-          <h1 className="text-2xl font-bold tracking-normal text-heading">
-            Abubakar Shaikh
-          </h1>
-          <div className="flex items-center gap-2 mt-1">
-            <span className="h-3 w-3 bg-success inline-block rounded-full" />{" "}
-            <p className="text-sm tracking-wide text-subheading">
+        <div className="flex flex-col gap-1.5">
+          <h1 className="text-2xl font-bold text-white">Abubakar Shaikh</h1>
+
+          <p className="flex items-center gap-1.5 text-gray-400">
+            <MapPin className="h-4 w-4" aria-hidden="true" />
+            Mumbai, India
+            <span className="flex items-center gap-1.5 rounded-full border border-success/30 bg-success/10 px-2.5 py-0.5 text-xs font-medium text-success">
+              <span className="h-2 w-2 rounded-full bg-success" />
               Available for work
-            </p>
-          </div>
+            </span>
+          </p>
         </div>
       </div>
       <p className="text-sm sm:text-md mt-4 tracking-wide text-description mb-2">
