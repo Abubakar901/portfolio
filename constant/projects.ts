@@ -29,7 +29,7 @@ export const projectsList = [
       "React Context API",
     ],
     githubUrl: "https://github.com/Abubakar901/loan-emi-calculator",
-    liveUrl: "https://loan-emi-calculator-fa4euph4m-abubakar-shaikhs-projects.vercel.app/",
+    liveUrl: "https://loan-emi-calculator-olive-eta.vercel.app/",
   },
   {
     id: 3,

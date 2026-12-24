@@ -1,8 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
 
-import SocialLinks from '@/components/SocialLinks/SocialLinks';
-
 const Navbar = () => {
   const linkStyle = "text-sm text-subheading tracking-wide hover:text-heading";
 

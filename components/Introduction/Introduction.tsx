@@ -1,5 +1,5 @@
 import Avatar from "@/components/Introduction/Avatar/Avatar";
-import SocialLinks from "../SocialLinks/SocialLinks";
+import SocialLinks from "@/components/SocialLinks/SocialLinks";
 
 const Introduction = () => {
   return (

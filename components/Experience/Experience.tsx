@@ -1,8 +1,9 @@
+import clsx from "clsx";
+
 import { Card } from "@/components/ui/Card";
 import TimelineConnector from "@/components/TimelineConnector/TimelineConnector";
 
 import { experienceData } from "@/constant/experience";
-import clsx from "clsx";
 
 const Experience = () => {
   return (

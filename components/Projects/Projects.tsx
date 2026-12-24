@@ -1,18 +1,19 @@
-
 "use client";
 
-import { useState } from "react";
-import { ChevronLeft, ChevronRight, ArrowUpRight } from "lucide-react";
+import clsx from "clsx";
+import { useRef, useState, type TouchEvent } from "react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 
-import { LinkButton } from "@/components/ui/LinkButton";
 import { ProjectCard } from "@/components/Projects/Card/Card";
 import { projectsList } from "@/constant/projects";
 
-import clsx from "clsx";
+
+const SWIPE_THRESHOLD = 50;
 
 const Projects = () => {
   const [activeIndex, setActiveIndex] = useState(0);
   const [direction, setDirection] = useState<"prev" | "next">("next");
+  const touchStart = useRef<{ x: number; y: number } | null>(null);
 
   if (!projectsList.length) return null;
 
@@ -39,20 +40,49 @@ const Projects = () => {
     setActiveIndex(nextIndex);
   };
 
+  const handleTouchStart = (e: TouchEvent<HTMLDivElement>) => {
+    if (e.touches.length !== 1) {
+      touchStart.current = null;
+      return;
+    }
+
+    const { clientX, clientY } = e.touches[0];
+    touchStart.current = { x: clientX, y: clientY };
+  };
+
+  const handleTouchEnd = (e: TouchEvent<HTMLDivElement>) => {
+    if (!touchStart.current) return;
+
+    const { clientX, clientY } = e.changedTouches[0];
+    const deltaX = clientX - touchStart.current.x;
+    const deltaY = clientY - touchStart.current.y;
+    touchStart.current = null;
+
+    if (
+      Math.abs(deltaX) < SWIPE_THRESHOLD ||
+      Math.abs(deltaX) <= Math.abs(deltaY)
+    ) {
+      return;
+    }
+
+    if (deltaX < 0) handleNext();
+    else handlePrevious();
+  };
+
   return (
     <div id="projects">
       {/* Header */}
       <div className="flex items-center justify-between">
         <h2 className="text-heading tracking-wide text-lg">Projects</h2>
-
-        {/* <LinkButton href="/projects" target="_blank">
-          View all projects
-          <ArrowUpRight size={18} aria-hidden="true" />
-        </LinkButton> */}
       </div>
 
       {/* Carousel */}
-      <div className="mt-3 sm:mt-5 w-full overflow-hidden">
+      <div
+        className="mt-3 sm:mt-5 w-full overflow-hidden touch-pan-y touch-pinch-zoom"
+        onTouchStart={handleTouchStart}
+        onTouchEnd={handleTouchEnd}
+        onTouchCancel={() => (touchStart.current = null)}
+      >
         <div
           key={activeIndex}
           className={clsx(
