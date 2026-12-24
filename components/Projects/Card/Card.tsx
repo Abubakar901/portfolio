@@ -56,30 +56,30 @@ export const ProjectCard = ({
         </div>
 
         <div className="flex items-center gap-2 sm:gap-4 my-2">
-          {githubUrl && (
-            <LinkButton
-              href={githubUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex-1"
-            >
-              <CodeXml size={17} aria-hidden="true" />
-              GitHub
-            </LinkButton>
-          )}
+  {githubUrl && (
+    <LinkButton
+      href={githubUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="flex-1 whitespace-nowrap px-2 sm:px-4"
+    >
+      <CodeXml size={17} aria-hidden="true" />
+      GitHub
+    </LinkButton>
+  )}
 
-          {liveUrl && (
-            <LinkButton
-              href={liveUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex-1"
-            >
-              <ExternalLink size={17} aria-hidden="true" />
-              Live Demo
-            </LinkButton>
-          )}
-        </div>
+  {liveUrl && (
+    <LinkButton
+      href={liveUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="flex-1 whitespace-nowrap px-2 sm:px-4"
+    >
+      <ExternalLink size={17} aria-hidden="true" />
+      Live Demo
+    </LinkButton>
+  )}
+</div>
       </div>
     </Card>
   );
