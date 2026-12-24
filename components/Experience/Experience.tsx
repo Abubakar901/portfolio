@@ -2,38 +2,43 @@ import { Card } from "@/components/ui/Card";
 import TimelineConnector from "@/components/TimelineConnector/TimelineConnector";
 
 import { experienceData } from "@/constant/experience";
+import clsx from "clsx";
 
 const Experience = () => {
   return (
-    <div className="flex flex-col gap-6 pt-[5px] pb-[5px]">
+    <div className="flex flex-col pt-[5px] pb-[5px]">
       {experienceData.map((item, index) => {
         const isLast = index === experienceData.length - 1;
 
         return (
-          <div className="flex gap-4" key={item.company}>
+          <div className="flex gap-3 sm:gap-4" key={item.company}>
             <TimelineConnector
-              lineClass={isLast ? "!h-[113px]" : "!h-[142px]"}
+              isLast={isLast}
+              className="[--dot-top:2px] md:[--dot-top:4px]"
             />
-            <div className="w-full">
-              <div className="flex justify-between items-center">
-                <h3 className="text-heading/70 text-lg tracking-wide font-medium">
+            <div className={clsx("min-w-0 flex-1", !isLast && "pb-6")}>
+              <div className="grid grid-cols-1 sm:grid-cols-[1fr_auto] sm:gap-x-4">
+                <h3 className="text-heading text-md md:text-lg tracking-wide">
                   {item.company}
                 </h3>
-                <p className="text-heading/70 tracking-wider text-sm">
+
+                {/* one row on mobile, two grid cells from sm up */}
+                <div className="flex flex-wrap items-center gap-x-1 sm:contents">
+                  <h4 className="text-impheading tracking-wider text-sm sm:col-start-1 sm:row-start-2">
+                    {item.designation}
+                  </h4>
+                  <p className="text-subheading tracking-wider text-sm before:content-['('] after:content-[')'] sm:before:content-none sm:after:content-none sm:col-start-2 sm:row-start-2 sm:text-right">
+                    {item.location}
+                  </p>
+                </div>
+
+                <p className="text-subheading tracking-wider text-sm sm:col-start-2 sm:row-start-1 sm:self-center sm:text-right">
                   {item.timeline}
-                </p>
-              </div>
-              <div className="flex justify-between items-center">
-                <h4 className="text-subheading tracking-wider text-sm">
-                  {item.designation}
-                </h4>
-                <p className="text-subheading tracking-wider text-sm">
-                  {item.location}
                 </p>
               </div>
               {/* card */}
               <Card className="mt-2">
-                <p className="text-subheading text-sm tracking-wider mb-2">
+                <p className="text-description text-sm tracking-wider">
                   {item.description}
                 </p>
               </Card>

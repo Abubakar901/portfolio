@@ -11,8 +11,8 @@ interface SocialLinksProps {
 
 const SocialLinks = ({ header = true }: SocialLinksProps) => {
   const linkClass = clsx(
-    "p-1 rounded-md",
-    header ? "border border-brand bg-brand/70" : "border border-subheading",
+    "p-1 rounded-md min-w-7 min-h-7",
+    header ? "border border-line bg-button hover:bg-button-hover" : "border border-subheading",
   );
 
   return (

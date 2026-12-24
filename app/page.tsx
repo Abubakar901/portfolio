@@ -10,7 +10,7 @@ export default function Home() {
   return (
     <>
       {/* <Navbar /> */}
-      <main className="mt-20 flex flex-col flex-1 gap-10">
+      <main className="mt-20 flex flex-col flex-1 gap-6 sm:gap-8 md:gap-10">
         <Introduction />
         <TabSection />
         <Projects />

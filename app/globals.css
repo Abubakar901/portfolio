@@ -1,27 +1,50 @@
 @import "tailwindcss";
 
+
 :root {
   --background: #101828;
-  --foreground: #F1F5F9;
-  --heading: #F1F5F9;
-  --subheading: #999EA6;
+  --foreground: #F9FAFB;
+  --heading: #F9FAFB;
+  --subheading: #9CA3AF;
+  --description: #C7CDD8;
+  --impheading: #A5B4FC;
   --brand: #6366F1;
+  --card-bg: #19203D;
+  --tab-bg: #222752;
+  --button: #3F46A0;
+  --button-hover: #4C54B8;
+  --line: #3A4178;
+  --divider: #2A3155;
+  --tag-bg: #252C5C;
+  --tag-text: #C7D2FE;
+  --success: #22C55E;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  --font-sans: var(--font-inter);
   --font-mono: var(--font-geist-mono);
-  --color-brand: var(--brand);
   --color-heading: var(--heading);
   --color-subheading: var(--subheading);
+  --color-description: var(--description);
+  --color-impheading: var(--impheading);
+  --color-brand: var(--brand);
+  --color-card-bg: var(--card-bg);
+  --color-tab-bg: var(--tab-bg);
+  --color-button: var(--button);
+  --color-button-hover: var(--button-hover);
+  --color-line: var(--line);
+  --color-divider: var(--divider);
+  --color-tag-bg: var(--tag-bg);
+  --color-tag-text: var(--tag-text);
+  --color-success: var(--success);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-inter), Arial, Helvetica, sans-serif;
 }
 
 html {

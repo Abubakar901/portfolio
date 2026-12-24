@@ -52,7 +52,7 @@ const Projects = () => {
       </div>
 
       {/* Carousel */}
-      <div className="mt-5 w-full overflow-hidden">
+      <div className="mt-3 sm:mt-5 w-full overflow-hidden">
         <div
           key={activeIndex}
           className={clsx(
@@ -72,7 +72,7 @@ const Projects = () => {
           type="button"
           onClick={handlePrevious}
           aria-label="Previous project"
-          className="border border-brand bg-brand/10 rounded-md p-2 cursor-pointer hover:bg-brand/20 transition-colors"
+          className="border border-line bg-card-bg rounded-md p-2 cursor-pointer hover:bg-tab-bg hover:border-brand transition-colors"
         >
           <ChevronLeft size={24} aria-hidden="true" />
         </button>
@@ -90,7 +90,7 @@ const Projects = () => {
                 "h-2 rounded-full transition-all duration-300",
                 activeIndex === index
                   ? "w-6 bg-brand"
-                  : "w-2 bg-brand/30 hover:bg-brand/60"
+                  : "w-2 bg-divider hover:bg-line"
               )}
             />
           ))}
@@ -100,7 +100,7 @@ const Projects = () => {
           type="button"
           onClick={handleNext}
           aria-label="Next project"
-          className="border border-brand bg-brand/10 rounded-md p-2 cursor-pointer hover:bg-brand/20 transition-colors"
+          className="border border-line bg-card-bg rounded-md p-2 cursor-pointer hover:bg-tab-bg hover:border-brand transition-colors"
         >
           <ChevronRight size={24} aria-hidden="true" />
         </button>

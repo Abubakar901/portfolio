@@ -41,12 +41,12 @@ export const Tabs = ({
       <div
         role="tablist"
         aria-label="Professional background"
-        className="relative flex items-center w-full bg-brand/20 p-1 rounded-md"
+        className="relative flex items-center w-full bg-tab-bg p-1 rounded-md"
       >
         {/* Sliding Background */}
         <div
           aria-hidden="true"
-          className="absolute top-1 bottom-1 left-1 rounded-md bg-brand/50 transition-transform duration-300 ease-in-out"
+          className="absolute top-1 bottom-1 left-1 rounded-md bg-button transition-transform duration-300 ease-in-out"
           style={{
             width: `calc((100% - 8px) / ${tabs.length})`,
             transform: `translateX(${activeIndex * 100}%)`,
@@ -66,9 +66,9 @@ export const Tabs = ({
               aria-controls={`${id}-panel-${item.id}`}
               tabIndex={isActive ? 0 : -1}
               onClick={() => setActiveTab(item.id)}
-              className={`relative z-10 h-10 flex-1 min-w-0 rounded-md cursor-pointer text-[16px] font-medium tracking-wider transition-colors duration-300 ${
+              className={`relative z-10 h-10 flex-1 min-w-0 rounded-md cursor-pointer text-[14px] md:text-[16px] tracking-wider transition-colors duration-300 ${
                 isActive
-                  ? "text-heading"
+                  ? "text-white"
                   : "text-subheading hover:text-heading"
               }`}
             >
@@ -85,7 +85,7 @@ export const Tabs = ({
         role="tabpanel"
         aria-labelledby={`${id}-tab-${selectedTab.id}`}
         tabIndex={0}
-        className="tab-panel-enter w-full min-w-0 mt-4"
+        className="tab-panel-enter w-full min-w-0 mt-2 sm:mt-4 overflow-hidden"
       >
         {selectedTab.content}
       </div>
